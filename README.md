@@ -37,21 +37,8 @@ On GitHub, I use this space to practice programming, explore new technologies, a
 <br/><br/>
 
 
-### 📚 Librarian and Information Management
-
-- 📖 Cataloging (AACR2)
-- 🗂️ Classification (DDC)
-- 🏛️ Records Management
-- 📑 Digital Preservation
-- 🔍 Information Organization & Retrieval
-- 🏢 Pergamum & Biblivre Library Systems
-- 📊 Metadata
----
-
 ## 🎯 Areas of Interest
 
-- 📚 Library and Information Science
-- 🗃️ Records Management
 - 💾 Digital Preservation
 - 📊 Data Science for Information Management
 - 💻 Software Development
