@@ -45,8 +45,5 @@ On GitHub, I use this space to practice programming, explore new technologies, a
 
 ## 🎯 Areas of Interest
 
-- 💾 Digital Preservation
-- 📊 Data Science for Information Management
-- 💻 Software Development
-- 🤖 Technology for Information Centers
-- 📈 Project Management
+- 💻 **Full Stack Development**: web applications from interface to database, with JavaScript, React, Python, and SQL
+- 📊 **Data & Information Management**: turning data into insights for libraries, archives, and organizations
