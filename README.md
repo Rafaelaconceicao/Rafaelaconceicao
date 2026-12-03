@@ -1,12 +1,12 @@
 # 👩🏽‍💻 Rafaela Conceição
 
-**📚 Librarian & Documentalist | 💻 Developer in Training | 📂 Information Management & Technology**
+**📚 Librarian & Documentalist | 💻 Developer in Training**
 
 Hi There! I'm Rafaela.
 
-I'm currently pursuing a Bachelor's degree in Library and Information Science at UFBA while also studying Systems Development at SENAI. I am interested in combining **Information Management**, **Library and Information Science**, and **Technology** to develop solutions for information organization, preservation, retrieval, and analysis.
+I'm studying Library and Information Science at **UFBA** and Systems Development at **SENAI**, combining a solid background in **information organization** with hands-on **software development**.
 
-Currently, I am studying software development, databases, and programming, as well as learning about records management, information organization, metadata, and digital preservation.
+I build and study solutions to **organize, preserve, retrieve, and analyze information**, an area where data quality, metadata, and good structure make software work better.
 
 On GitHub, I use this space to practice programming, explore new technologies, and build projects as I continue developing my skills.
 
